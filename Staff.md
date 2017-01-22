@@ -1,4 +1,4 @@
 # Republic at War Staff
 
 * z3r0x
-* AnakinSklavenwalker
+* [AnakinSklavenwalker](https://github.com/Republic-at-War/Republic-At-War/wiki/AnakinSklavenwalker)
