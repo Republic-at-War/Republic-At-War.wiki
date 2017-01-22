@@ -3,6 +3,6 @@
 [News, Updates, Features]
 [Development Blog]
 [Changelog]
-[Credits]
+[Permissions and Credits]
 [FAQ]
 [Staff]
