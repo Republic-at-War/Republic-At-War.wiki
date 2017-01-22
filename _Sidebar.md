@@ -12,6 +12,6 @@
 
 [Permissions and Credits]
 
-[FAQ]
+[FAQ](https://github.com/Republic-at-War/Republic-At-War/wiki/FAQ)
 
 [Staff](https://github.com/Republic-at-War/Republic-At-War/wiki/Staff)
