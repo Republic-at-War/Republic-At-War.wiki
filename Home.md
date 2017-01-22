@@ -18,3 +18,10 @@ For further details how to install the mod correctly please refer to the [Instal
 
 
 ## How to post issues
+
+* Please read the these before posting for the first time.
+* Search the other issues to see if yours already covered.
+* Use a meaningful title for your issue.
+* Use the predefined tags when creating an issue. 
+* Tag an issue with the version of the Mod you are referring to.
+* When posing a bug please describe the issue and setting that lead to it as detailed as possible
