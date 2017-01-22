@@ -5,5 +5,16 @@ Republic at War is a total conversion modification for Star Wars Empire at War F
 
 ## Getting the Mod
 
+### Version 1.1.5
+Republic at War 1.1.5 can be downloaded on [Moddb.com](http://www.moddb.com/mods/republic-at-war/). There is a section called "Files". Here you can find the two relevant downloads: 
+
+* Republic at War v1.1.5
+* Republic at War v1.1.5 [Minimal | ADV USERS ONLY]
+
+You only will need just one of them. If you have the disk version of Forces of Corruption we suggest to download "Republic at War v1.1.5". For Steam-Users we highly suggest using "Republic at War v1.1.5 [Minimal | ADV USERS ONLY]". 
+Both downloads contain the exact same version of the mod just the installing procedures are different.
+
+For further details how to install the mod correctly please refer to the [Install Instructions]
+
 
 ## How to post issues
