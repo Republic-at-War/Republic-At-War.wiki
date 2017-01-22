@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/Republic-at-War/Republic-At-War/wiki)
