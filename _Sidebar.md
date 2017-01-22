@@ -1,5 +1,5 @@
 [Home](https://github.com/Republic-at-War/Republic-At-War/wiki)
-[Install Instructions]
+[Install Instructions](https://github.com/Republic-at-War/Republic-At-War/wiki/Install-Instructions)
 [News, Updates, Features]
 [Development Blog]
 [Changelog]
