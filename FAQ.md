@@ -24,3 +24,34 @@
 **Q:** Will unit X be in the next release?
 
 **A:** We really appreciate you have plans for Republic at War and we try to add content that is requests. The mod is for the fans. However Republic at War is far from being a simple unit replacement mod. Our goal is to create the ultimate clone wars experience with each new version. Adding new units will of course be part of any major update but we need to find the perfect mix between new features and new units. Therefore some requested units have to wait for other releases or will never see the light of earth (like Jar-Jar).
+
+***
+**Q:** I want to use models or other content from Republic at War for my mod. Can I use them. 
+
+**A:** If you are creating a private mod you can of course use any of our content. If you plan to release your mod make sure you give proper credits to ALL items you used. If you follow the rules, you can use our content without written permission. Please see the Manual or Credits file that comes with the mod to get detailed information how to credit content correctly.
+
+***
+**Q:** I want to be a Beta-Tester. Can I be one?
+
+**A:** We are looking for qualified people who have been a while with us. Based on your public activity, supporting and modding experience we will reward a few people to be a beta tester. We will inform you via PM on Moddb.com or Email. If you were not chosen the last time you will of course have the chance to be a tester the next period.   
+
+***
+**Q:** I want to edit the mod for instance to increase the population value of the units. Can you help me?
+
+**A:** Although you are free to edit Republic at War the staff will not support you changing our mod. If you are new to modding you might want to read some tutorials first. 
+
+***
+**Q:** I can start the mod but all my text says [MISSING]. How can I fix this?
+
+**A:** This is because you are using a different language version of the game that the mod. To fix this there are two options:
+
+1. The included Launcher of Republic at War 1.2 can do this this task for you. Open the launcher and navigate the "language" tab. Choose your game language from the list and click the "change language" button.
+2. You need to do some renaming of files and folders. Open the Republic at War mod folder and navigate to "...\Data\Text". Rename the MasterTextFile_English.dat to MasterTextFile_YOURLANGUAGE.dat. For example: MasterTextFile_Spanish.dat. Additionally you need to rename the folder "...\Data\Audio\Speech\English" to "...\Data\Audio\Speech\YOURLANGUAGE".
+
+***
+**Q:** The AI is even on easy very hard. Is this intended?
+
+**A:** The AI know from Empire at War was very weak and people seem to get used to it. We want Republic at War to be a real challenge for the players. However in version 1.1 and 1.1.5 AI was indeed a bit too strong on easy level. For the newer versions we changed that.
+
+***
+ 
