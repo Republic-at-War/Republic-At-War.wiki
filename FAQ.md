@@ -64,3 +64,9 @@
 **A:** Sadly the official servers have been shut down. Please review some Youtube/Online tutorials about how to play Republic at War/Empire at War online. In general you can play Republic at War online or in a LAN against each other. Multiplayer Galactic Conquests are however not supported in version 1.1 to 1.2
 
 ***
+**Q:** How do i download the mod?
+
+**A:** To get more information please see [Getting the Mod](https://github.com/Republic-at-War/Republic-At-War/wiki#getting-the-mod)
+
+***
+
