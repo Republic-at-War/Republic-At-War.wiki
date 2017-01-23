@@ -54,4 +54,13 @@
 **A:** The AI know from Empire at War was very weak and people seem to get used to it. We want Republic at War to be a real challenge for the players. However in version 1.1 and 1.1.5 AI was indeed a bit too strong on easy level. For the newer versions we changed that.
 
 ***
- 
+**Q:** Some of the textures do not match to the rest of the unit. The venator for example has a solid red. How can I fix this?
+
+**A:** This issue usually occurs when you try to launch the mod with an Intel integrated graphics card. Please try running the mod with a dedicated graphics card from NVIDIA or AMD. Also make sure you have high video settings enabled in the game.
+
+***
+**Q:** I wan to play Republic at War online with my friends. How to do that?
+
+**A: ** Sadly the official servers have been shut down. Please review some Youtube/Online tutorials about how to play Republic at War/Empire at War online. In general you can play Republic at War online or in a LAN against each other. Multiplayer Galactic Conquests are however not supported in version 1.1 to 1.2
+
+***
