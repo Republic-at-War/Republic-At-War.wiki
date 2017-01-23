@@ -22,5 +22,3 @@ NOTE: Make sure your install directory is the root of Forces od Corruption. An e
 
     Steam Users Only: Open up your Steam Library, right click on “Star Wars: Empire at War Gold” and click properties.  Under the general tab, click on “set launch options”.  In the dialog box, put in “sweaw MODPATH=Mods\Republic_At_War” (without quotes).
 
-
-Thank you for installing Republic at War.
