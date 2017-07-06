@@ -11,19 +11,19 @@
 ***
 **Q:** My AI is not working/doing anything. How can I fix this?
 
-**A:** This is an issue because the mod was not installed correctly. Please see the [Install Instruction](https://github.com/Republic-at-War/Republic-At-War/wiki/Install-Instructions). Make sure in your Forces of Corruption data directory is a folder called "XML". Inside this folder there must be a "AI" folder. If this does not exists you installed raw wrong!
+**A:** This is an issue because the mod was not installed correctly. Please see the [Install Instruction](https://github.com/Republic-at-War/Republic-At-War/wiki/Install-Instructions). Make sure in your Forces of Corruption data directory there is a folder called "XML". Inside this folder there must be a "AI" folder. If this does not exists you installed raw wrong!
 
 ***
 **Q:** How can I build unit X?
 
-**A:** Please look into the manual. If a unit has special build dependencies they are written there. For instance Imperial Star Destroyers are not buildable in Galactic Conquests in version 1.1.5. You will get three ISDs in the "Fall of the Jedi" GC after the empire has been formed. 
+**A:** Please look into the manual. If a unit has special build dependencies they are written there. For instance Imperial Star Destroyers are not buildable in Galactic Conquests in version 1.1.5. You will get three ISDs in the "Fall of the Jedi" GC after the Empire has been formed. 
 
 ***
 
 
 **Q:** Will unit X be in the next release?
 
-**A:** We really appreciate you have plans for Republic at War and we try to add content that is requests. The mod is for the fans. However Republic at War is far from being a simple unit replacement mod. Our goal is to create the ultimate clone wars experience with each new version. Adding new units will of course be part of any major update but we need to find the perfect mix between new features and new units. Therefore some requested units have to wait for other releases or will never see the light of earth (like Jar-Jar).
+**A:** We really appreciate you have plans for Republic at War and we try to add content that is requested. The mod is for the fans. However Republic at War is far from being a simple unit replacement mod. Our goal is to create the ultimate Clone Wars experience with each new version. Adding new units will of course be part of any major update but we need to find the perfect mix between new features and new units. Therefore some requested units have to wait for other releases or will never see the light of earth (like Jar-Jar).
 
 ***
 **Q:** I want to use models or other content from Republic at War for my mod. Can I use them. 
@@ -45,16 +45,16 @@
 
 **A:** This is because you are using a different language version of the game that the mod. To fix this there are two options:
 
-1. The included Launcher of Republic at War 1.2 can do this this task for you. Open the launcher and navigate the "language" tab. Choose your game language from the list and click the "change language" button.
+1. The included Launcher of Republic at War can do this this task for you. Open the launcher and navigate the "language" tab. Choose your game language from the list and click the "change language" button.
 2. You need to do some renaming of files and folders. Open the Republic at War mod folder and navigate to "...\Data\Text". Rename the MasterTextFile_English.dat to MasterTextFile_YOURLANGUAGE.dat. For example: MasterTextFile_Spanish.dat. Additionally you need to rename the folder "...\Data\Audio\Speech\English" to "...\Data\Audio\Speech\YOURLANGUAGE".
 
 ***
-**Q:** The AI is even on easy very hard. Is this intended?
+**Q:** The AI even on easy is very hard. Is this intended?
 
-**A:** The AI know from Empire at War was very weak and people seem to get used to it. We want Republic at War to be a real challenge for the players. However in version 1.1 and 1.1.5 AI was indeed a bit too strong on easy level. For the newer versions we changed that.
+**A:** The AI known from Empire at War was very weak and it seems people got used to it. We want Republic at War to be a real challenge for the players. However in version 1.1 and 1.1.5 AI was indeed a bit too strong on easy level. For the newer versions we changed that.
 
 ***
-**Q:** Some of the textures do not match to the rest of the unit. The venator for example has a solid red. How can I fix this?
+**Q:** Some of the textures do not match to the rest of the unit. The Venator for example has a solid red. How can I fix this?
 
 **A:** This issue usually occurs when you try to launch the mod with an Intel integrated graphics card. Please try running the mod with a dedicated graphics card from NVIDIA or AMD. Also make sure you have high video settings enabled in the game.
 
